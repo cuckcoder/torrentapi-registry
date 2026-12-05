@@ -1,0 +1,83 @@
+{
+  "id": "piratebay",
+  "display_name": "The Pirate Bay",
+  "engine": "json",
+  "enabled": true,
+  "mirrors": [
+    "https://apibay.org",
+    "https://pirateproxy.live",
+    "https://thepiratebay.zone",
+    "https://tpb.party"
+  ],
+  "supported_categories": [
+    "movies",
+    "tv",
+    "anime",
+    "documentaries",
+    "video"
+  ],
+  "blocked_category_prefixes": [
+    "5"
+  ],
+  "category_map": {
+    "movies": "201,207",
+    "tv": "205,208",
+    "anime": "200",
+    "documentaries": "200",
+    "video": "200"
+  },
+  "top100_map": {
+    "movies": "207",
+    "tv": "208",
+    "video": "200",
+    "documentaries": "200",
+    "all": "all"
+  },
+  "subcategories": {
+    "video": {
+      "movies": "201",
+      "movies-dvdr": "202",
+      "music-videos": "203",
+      "movie-clips": "204",
+      "tv-shows": "205",
+      "handheld": "206",
+      "hd-movies": "207",
+      "hd-tv": "208",
+      "3d": "209",
+      "other": "299"
+    }
+  },
+  "sentinel_rules": [
+    {
+      "field": "id",
+      "equals": "0"
+    },
+    {
+      "field": "name",
+      "equals": "No results returned"
+    }
+  ],
+  "endpoints": {
+    "search": "/q.php?q={query}&cat={category_id}",
+    "trending_day": "/precompiled/data_top100_recent_48.json",
+    "trending_week": "/precompiled/data_top100_48h.json",
+    "popular_day": "/precompiled/data_top100_{top100_category}.json",
+    "popular_week": "/precompiled/data_top100_{top100_category}.json",
+    "top100": "/precompiled/data_top100_{top100_category}.json",
+    "details": "/t.php?id={id}"
+  },
+  "extraction": {
+    "root_path": "$",
+    "fields": {
+      "id": "id",
+      "title": "name",
+      "info_hash": "info_hash",
+      "category": "category",
+      "seeders": "seeders",
+      "leeches": "leechers",
+      "size_bytes": "size",
+      "upload_timestamp": "added",
+      "uploader": "username"
+    }
+  }
+}

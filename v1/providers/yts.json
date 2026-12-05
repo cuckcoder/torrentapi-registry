@@ -1,0 +1,77 @@
+{
+  "id": "yts",
+  "display_name": "YTS / YIFY",
+  "engine": "json",
+  "enabled": true,
+  "mirrors": [
+    "https://movies-api.accel.li",
+    "https://yts.bz",
+    "https://yts.gg",
+    "https://yts.lt",
+    "https://yts.mx"
+  ],
+  "supported_categories": [
+    "movies",
+    "documentaries",
+    "video"
+  ],
+  "category_map": {},
+  "subcategories": {
+    "qualities": {
+      "720p": "720p",
+      "1080p": "1080p",
+      "2160p": "2160p",
+      "3D": "3D"
+    },
+    "genres": {
+      "action": "action",
+      "adventure": "adventure",
+      "animation": "animation",
+      "biography": "biography",
+      "comedy": "comedy",
+      "crime": "crime",
+      "documentary": "documentary",
+      "drama": "drama",
+      "family": "family",
+      "fantasy": "fantasy",
+      "film-noir": "film-noir",
+      "game-show": "game-show",
+      "history": "history",
+      "horror": "horror",
+      "music": "music",
+      "musical": "musical",
+      "mystery": "mystery",
+      "news": "news",
+      "reality-tv": "reality-tv",
+      "romance": "romance",
+      "sci-fi": "sci-fi",
+      "sport": "sport",
+      "talk-show": "talk-show",
+      "thriller": "thriller",
+      "war": "war",
+      "western": "western"
+    }
+  },
+  "endpoints": {
+    "search": "/api/v2/list_movies.json?query_term={query}&page={page}&limit={limit}&quality={quality}&genre={genre}",
+    "trending": "/api/v2/list_movies.json?sort_by=peers&order_by=desc&page={page}&limit={limit}&quality={quality}&genre={genre}",
+    "popular": "/api/v2/list_movies.json?sort_by=download_count&order_by=desc&page={page}&limit={limit}&quality={quality}&genre={genre}",
+    "top100": "/api/v2/list_movies.json?sort_by=like_count&order_by=desc&page={page}&limit={limit}&quality={quality}&genre={genre}",
+    "details": "/api/v2/movie_details.json?movie_id={id}&with_images=true&with_cast=true"
+  },
+  "extraction": {
+    "root_path": "data.movies",
+    "multi_item_expansion": "torrents",
+    "fields": {
+      "title": "{movie.title_long} [{torrent.quality}]",
+      "info_hash": "torrent.hash",
+      "seeders": "torrent.seeds",
+      "leeches": "torrent.peers",
+      "size_bytes": "torrent.size_bytes",
+      "quality": "torrent.quality",
+      "poster_url": "movie.large_cover_image",
+      "imdb_id": "movie.imdb_code",
+      "language": "movie.language"
+    }
+  }
+}

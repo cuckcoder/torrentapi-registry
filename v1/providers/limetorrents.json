@@ -1,0 +1,103 @@
+{
+  "id": "limetorrents",
+  "display_name": "LimeTorrents",
+  "engine": "html",
+  "enabled": true,
+  "mirrors": [
+    "https://www.limetorrents.fun",
+    "https://limetorrents.cc",
+    "https://limetorrents.lol"
+  ],
+  "supported_categories": [
+    "movies",
+    "tv",
+    "anime",
+    "video"
+  ],
+  "category_map": {
+    "movies": "Movies",
+    "tv": "TV-shows",
+    "anime": "Anime",
+    "video": "Movies"
+  },
+  "subcategories": {
+    "categories": {
+      "movies": "Movies",
+      "tv": "TV-shows",
+      "anime": "Anime"
+    }
+  },
+  "endpoints": {
+    "search": "/search/all/{query}/seeds/{page}/",
+    "category_search": "/search/{category}/{query}/seeds/{page}/",
+    "browse": "/browse-torrents/{category}/seeds/{page}/",
+    "trending_day": "/latest100",
+    "trending_week": "/latest100",
+    "popular_day": "/top100",
+    "popular_week": "/top100",
+    "top100": "/top100",
+    "details": "/{slug}-torrent-{id}.html"
+  },
+  "extraction": {
+    "row_selector": "table.table2 tr",
+    "fields": {
+      "title": {
+        "selector": "div.tt-name a:nth-of-type(2)",
+        "fallback": "div.tt-name a, a[href*='-torrent-']",
+        "attr": "text"
+      },
+      "page_url": {
+        "selector": "div.tt-name a:nth-of-type(2)",
+        "fallback": "div.tt-name a, a[href*='-torrent-']",
+        "attr": "href"
+      },
+      "id": {
+        "selector": "div.tt-name a:nth-of-type(2)",
+        "fallback": "div.tt-name a, a[href*='-torrent-']",
+        "attr": "href",
+        "regex": "-torrent-(\\d+)\\.html"
+      },
+      "seeders": {
+        "selector": "td.tdseed",
+        "attr": "text",
+        "type": "int"
+      },
+      "leeches": {
+        "selector": "td.tdleech",
+        "attr": "text",
+        "type": "int"
+      },
+      "size": {
+        "selector": "td.tdnormal:nth-of-type(3)",
+        "attr": "text"
+      },
+      "category": {
+        "selector": "td.tdnormal:nth-of-type(2)",
+        "fallback": "td:nth-of-type(2)",
+        "attr": "text",
+        "regex": "in\\s+([A-Za-z]+)"
+      }
+    },
+    "detail_fields": {
+      "magnet": {
+        "selector": "a.csprite_dltorrent[href^='magnet:'], a[href^='magnet:']",
+        "attr": "href"
+      },
+      "torrent_url": {
+        "selector": "a.csprite_dltorrent[href$='.torrent'], a[href$='.torrent']",
+        "attr": "href"
+      },
+      "info_hash": {
+        "selector": "div.torrentinfo table tr",
+        "attr": "text",
+        "regex": "Torrent Hash\\s*:\\s*([0-9a-fA-F]{40})",
+        "case_insensitive": true
+      },
+      "description": {
+        "selector": "div#content",
+        "attr": "text"
+      }
+    },
+    "magnet_resolve_top_n": 5
+  }
+}

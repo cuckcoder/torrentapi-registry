@@ -1,0 +1,37 @@
+name: Mirror Health Probe, Tracker Sync & Dynamic Reorder
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"  # Off-peak 12h schedule to avoid standard on-the-hour load spikes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Autonomous Mirror Probe & Tracker Sync
+        run: python .github/scripts/update_registry.py
+      - name: Commit & Push Changes (Only on Diff)
+        id: auto_commit_action
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update live mirror latency and daily tracker list [skip ci]"
+          skip_dirty_check: false
+      - name: Purge jsDelivr CDN Cache
+        if: steps.auto_commit_action.outputs.changes_detected == 'true'
+        run: |
+          echo "Purging jsDelivr edge cache for updated manifest..."
+          curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/v1/manifest.json" || true
+          git diff --name-only HEAD~1 HEAD | grep "^v1/" | while read -r file; do
+            echo "Purging jsDelivr cache for $file..."
+            curl -s "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/$file" || true
+          done

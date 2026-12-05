@@ -1,0 +1,100 @@
+{
+  "categories": [
+    {
+      "id": "movies",
+      "label": "Movies",
+      "description": "4K UHD, 1080p, 720p feature films and cinema releases",
+      "is_adult": false,
+      "aliases": [
+        "movie",
+        "film",
+        "films"
+      ],
+      "providers": [
+        "yts",
+        "piratebay",
+        "1337x",
+        "limetorrents"
+      ]
+    },
+    {
+      "id": "tv",
+      "label": "TV Shows",
+      "description": "Series, full seasons, and latest episodes",
+      "is_adult": false,
+      "aliases": [
+        "series",
+        "television",
+        "shows",
+        "show"
+      ],
+      "providers": [
+        "eztv",
+        "piratebay",
+        "1337x",
+        "limetorrents"
+      ]
+    },
+    {
+      "id": "anime",
+      "label": "Anime",
+      "description": "Subbed, dubbed, dual-audio, and raw anime",
+      "is_adult": false,
+      "aliases": [
+        "animation"
+      ],
+      "providers": [
+        "nyaa",
+        "1337x",
+        "limetorrents",
+        "piratebay"
+      ]
+    },
+    {
+      "id": "documentaries",
+      "label": "Documentaries",
+      "description": "Nature, science, history, and factual cinema",
+      "is_adult": false,
+      "aliases": [
+        "doc",
+        "docs",
+        "documentary"
+      ],
+      "providers": [
+        "yts",
+        "1337x",
+        "piratebay"
+      ]
+    },
+    {
+      "id": "live-action",
+      "label": "Live Action & Asian Drama",
+      "description": "Asian live action films, TV dramas, and idol media",
+      "is_adult": false,
+      "aliases": [
+        "drama",
+        "asian-drama"
+      ],
+      "providers": [
+        "nyaa"
+      ]
+    },
+    {
+      "id": "video",
+      "label": "All Video",
+      "description": "Combined stream across Movies, TV, Anime, and Documentaries",
+      "is_adult": false,
+      "aliases": [
+        "media"
+      ],
+      "providers": [
+        "piratebay",
+        "yts",
+        "1337x",
+        "limetorrents",
+        "nyaa",
+        "eztv"
+      ]
+    }
+  ]
+}

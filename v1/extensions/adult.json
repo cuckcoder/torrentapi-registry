@@ -1,0 +1,97 @@
+{
+  "id": "adult",
+  "category": {
+    "id": "xxx",
+    "label": "Adult (18+)",
+    "description": "Adult video content and adult cinema releases",
+    "is_adult": true,
+    "aliases": [
+      "adult",
+      "porn",
+      "xxx"
+    ],
+    "providers": [
+      "piratebay",
+      "1337x"
+    ]
+  },
+  "feeds": [
+    {
+      "id": "xxx_trending_day",
+      "label": "Adult Hot Today",
+      "type": "trending",
+      "time_window": "day",
+      "category": "xxx"
+    },
+    {
+      "id": "xxx_top100",
+      "label": "Adult Top 100",
+      "type": "top100",
+      "category": "xxx"
+    }
+  ],
+  "curated_shelves": [
+    {
+      "id": "adult_trending",
+      "label": "Trending Adult",
+      "feed": "xxx_trending_day",
+      "category": "xxx",
+      "is_adult": true
+    },
+    {
+      "id": "adult_top100",
+      "label": "Top 100 Adult",
+      "feed": "xxx_top100",
+      "category": "xxx",
+      "is_adult": true
+    }
+  ],
+  "provider_overrides": {
+    "piratebay": {
+      "category_map": {
+        "xxx": "500"
+      },
+      "top100_map": {
+        "xxx": "500"
+      },
+      "subcategories": {
+        "xxx": {
+          "movies": "501",
+          "movies-dvdr": "502",
+          "pictures": "503",
+          "games": "504",
+          "hd-movies": "505",
+          "movie-clips": "506",
+          "other": "599"
+        }
+      },
+      "blocked_category_prefixes": []
+    },
+    "1337x": {
+      "category_map": {
+        "xxx": "XXX"
+      },
+      "category_slugs": {
+        "xxx": "xxx"
+      },
+      "top100_map": {
+        "xxx": "xxx"
+      },
+      "top100_slugs": {
+        "xxx": "xxx"
+      },
+      "subcategories": {
+        "xxx": {
+          "video": "72",
+          "hd-video": "50",
+          "picture": "71",
+          "magazines": "52",
+          "hentai": "69",
+          "games": "68"
+        }
+      },
+      "blocked_categories": [],
+      "blocked_subcategory_ids": []
+    }
+  }
+}

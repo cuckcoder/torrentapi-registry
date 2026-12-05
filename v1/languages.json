@@ -1,0 +1,66 @@
+{
+  "languages": [
+    {
+      "id": "hindi",
+      "label": "Hindi & Bollywood",
+      "title_regex": "\\b(hindi|hin|bollywood)\\b",
+      "case_insensitive": true,
+      "search_suffix": "Hindi",
+      "provider_subcategories": {
+        "1337x": {
+          "category": "movies",
+          "subcategory": "bollywood"
+        }
+      }
+    },
+    {
+      "id": "dual_audio",
+      "label": "Dual Audio (Hindi / English)",
+      "title_regex": "\\b(dual[\\s._-]?audio|multi[\\s._-]?audio|hin[\\s._-]?eng|eng[\\s._-]?hin)\\b",
+      "case_insensitive": true,
+      "search_suffix": "Dual Audio",
+      "provider_subcategories": {
+        "1337x": {
+          "category": "movies",
+          "subcategory": "dual-audio"
+        }
+      }
+    },
+    {
+      "id": "english_sub",
+      "label": "English Translated / Subbed",
+      "title_regex": "\\b(esubs?|msubs?|multi[\\s._-]?subs?|eng[\\s._-]?subs?|subbed)\\b",
+      "case_insensitive": true,
+      "provider_subcategories": {
+        "nyaa": {
+          "category": "anime",
+          "subcategory": "english-translated"
+        },
+        "1337x": {
+          "category": "anime",
+          "subcategory": "subbed"
+        }
+      }
+    },
+    {
+      "id": "south_indian",
+      "label": "Tamil / Telugu / Malayalam",
+      "title_regex": "\\b(tamil|telugu|malayalam|kannada|south[\\s._-]?dub)\\b",
+      "case_insensitive": true,
+      "search_suffix": "Tamil Telugu"
+    },
+    {
+      "id": "asian_drama",
+      "label": "Asian Live Action & Drama",
+      "title_regex": "\\b(kdrama|k-drama|c-drama|cdrama|jdrama|j-drama|korean|japanese|mandarin|cantonese)\\b",
+      "case_insensitive": true,
+      "search_suffix": "Eng Sub",
+      "provider_subcategories": {
+        "nyaa": {
+          "category": "live-action",
+          "subcategory": "english-translated"
+        }
+      }
+    }
+  ]
+}

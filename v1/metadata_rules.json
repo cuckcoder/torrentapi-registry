@@ -1,0 +1,143 @@
+{
+  "resolution": [
+    {
+      "pattern": "\\b(2160p|4k|uhd|1080p|1080i|fhd|720p|576p|480p)\\b",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "2160p": "2160p",
+        "4k": "2160p",
+        "uhd": "2160p",
+        "1080p": "1080p",
+        "1080i": "1080i",
+        "fhd": "1080p",
+        "720p": "720p",
+        "576p": "576p",
+        "480p": "480p"
+      }
+    }
+  ],
+  "codec": [
+    {
+      "pattern": "\\b(x265|hevc|h\\.?265|x264|h\\.?264|avc|av1|xvid|divx)\\b",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "x265": "x265",
+        "hevc": "x265",
+        "h265": "x265",
+        "h.265": "x265",
+        "x264": "x264",
+        "h264": "x264",
+        "h.264": "x264",
+        "avc": "x264",
+        "av1": "av1",
+        "xvid": "xvid",
+        "divx": "divx"
+      }
+    }
+  ],
+  "source": [
+    {
+      "pattern": "\\b(bluray|bdrip|brrip|web-?dl|webrip|web|hdtv|dvdrip|dvd|remux|telesync|cam)\\b",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "bluray": "bluray",
+        "bdrip": "bluray",
+        "brrip": "bluray",
+        "web-dl": "web-dl",
+        "webdl": "web-dl",
+        "webrip": "webrip",
+        "web": "web",
+        "hdtv": "hdtv",
+        "dvdrip": "dvdrip",
+        "dvd": "dvd",
+        "remux": "remux",
+        "telesync": "telesync",
+        "cam": "cam"
+      }
+    }
+  ],
+  "audio": [
+    {
+      "pattern": "\\b(aac|ac3|dts(?:-hd)?|truehd|atmos|flac|mp3|eac3|ddp(?:5\\.1)?|dd\\+?(?:5\\.1)?|opus)\\b",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "atmos": "atmos",
+        "truehd": "truehd",
+        "dts-hd": "dts-hd",
+        "dts": "dts",
+        "eac3": "eac3",
+        "ddp5.1": "ddp5.1",
+        "ddp": "ddp",
+        "dd5.1": "ac3",
+        "dd": "ac3",
+        "dd+5.1": "ddp5.1",
+        "dd+": "ddp5.1",
+        "ac3": "ac3",
+        "aac": "aac",
+        "flac": "flac",
+        "opus": "opus",
+        "mp3": "mp3"
+      }
+    }
+  ],
+  "hdr": [
+    {
+      "pattern": "(?:^|[\\s._\\-\\[\\(])(dv|dovi|dolby[\\s._-]?vision|hdr10\\+|hdr10|hdr|hlg)(?:$|[\\s._\\-\\]\\)])",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "dv": "dolby-vision",
+        "dovi": "dolby-vision",
+        "dolby vision": "dolby-vision",
+        "dolby-vision": "dolby-vision",
+        "dolby.vision": "dolby-vision",
+        "dolby_vision": "dolby-vision",
+        "hdr10+": "hdr10+",
+        "hdr10": "hdr10",
+        "hdr": "hdr",
+        "hlg": "hlg"
+      }
+    }
+  ],
+  "language": [
+    {
+      "pattern": "\\b(dual[\\s._-]?audio|multi[\\s._-]?audio|hindi|hin|tamil|telugu|malayalam|kannada|japanese|jap|kor|korean|spanish|spa|french|fre|german|ger|ita|italian|rus|russian)\\b",
+      "case_insensitive": true,
+      "extract_group": 1,
+      "canonical_map": {
+        "dual-audio": "dual-audio",
+        "dual audio": "dual-audio",
+        "dual.audio": "dual-audio",
+        "dual_audio": "dual-audio",
+        "multi-audio": "multi-audio",
+        "multi audio": "multi-audio",
+        "multi.audio": "multi-audio",
+        "multi_audio": "multi-audio",
+        "hindi": "hindi",
+        "hin": "hindi",
+        "tamil": "tamil",
+        "telugu": "telugu",
+        "malayalam": "malayalam",
+        "kannada": "kannada",
+        "japanese": "japanese",
+        "jap": "japanese",
+        "korean": "korean",
+        "kor": "korean",
+        "spanish": "spanish",
+        "spa": "spanish",
+        "french": "french",
+        "fre": "french",
+        "german": "german",
+        "ger": "german",
+        "italian": "italian",
+        "ita": "italian",
+        "russian": "russian",
+        "rus": "russian"
+      }
+    }
+  ]
+}

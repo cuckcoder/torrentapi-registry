@@ -1,0 +1,194 @@
+{
+  "id": "1337x",
+  "display_name": "1337x",
+  "engine": "html",
+  "enabled": true,
+  "mirrors": [
+    "https://1337x.torrentbay.to",
+    "https://1337x.to",
+    "https://1337x.so",
+    "https://1337x.st",
+    "https://1337x.ws"
+  ],
+  "supported_categories": [
+    "movies",
+    "tv",
+    "anime",
+    "documentaries",
+    "video"
+  ],
+  "blocked_categories": [
+    "XXX"
+  ],
+  "blocked_subcategory_ids": [
+    "72",
+    "50",
+    "71",
+    "52",
+    "69",
+    "68"
+  ],
+  "category_map": {
+    "movies": "Movies",
+    "tv": "TV",
+    "anime": "Anime",
+    "documentaries": "Documentaries",
+    "video": "Movies"
+  },
+  "category_slugs": {
+    "movies": "movies",
+    "tv": "tv",
+    "anime": "anime",
+    "documentaries": "documentaries",
+    "video": "movies"
+  },
+  "top100_map": {
+    "movies": "movies",
+    "tv": "television",
+    "anime": "anime",
+    "documentaries": "documentaries",
+    "video": "movies",
+    "all": "all"
+  },
+  "top100_slugs": {
+    "movies": "movies",
+    "tv": "television",
+    "anime": "anime",
+    "documentaries": "documentaries",
+    "video": "movies",
+    "all": "all"
+  },
+  "subcategories": {
+    "movies": {
+      "4k": "37",
+      "uhd": "37",
+      "hd": "33",
+      "hevc": "34",
+      "x265": "34",
+      "bollywood": "28",
+      "3d": "27",
+      "dvd": "31",
+      "dual-audio": "30",
+      "mp4": "35",
+      "h264": "32"
+    },
+    "tv": {
+      "hd": "64",
+      "hevc": "65",
+      "x265": "65",
+      "sd": "66",
+      "cartoon": "61",
+      "dvd": "63"
+    },
+    "anime": {
+      "subbed": "4",
+      "dual-audio": "1",
+      "dubbed": "2",
+      "raw": "3"
+    },
+    "documentaries": {
+      "documentary": "11"
+    }
+  },
+  "category_aliases": {
+    "movies": {
+      "48": "37",
+      "4": "33",
+      "42": "34",
+      "76": "28"
+    },
+    "tv": {
+      "6": "64",
+      "41": "65",
+      "5": "66"
+    },
+    "anime": {
+      "78": "4"
+    }
+  },
+  "endpoints": {
+    "search": "/search/{query}/{page}/",
+    "category_search": "/category-search/{query}/{category}/{page}/",
+    "subcategory_browse": "/sub/{sub_id}/{page}/",
+    "trending_day": "/trending/d/{category_slug}/",
+    "trending_week": "/trending/w/{category_slug}/",
+    "trending_all_day": "/trending",
+    "trending_all_week": "/trending-week",
+    "popular_day": "/popular-{category_slug}",
+    "popular_week": "/popular-{category_slug}-week",
+    "popular_all_day": "/popular",
+    "popular_all_week": "/popular-week",
+    "top100": "/top-100-{category_slug}",
+    "top100_all": "/top-100",
+    "details": "/torrent/{id}/"
+  },
+  "extraction": {
+    "row_selector": "table.table-list tbody tr",
+    "fields": {
+      "title": {
+        "selector": "td.name a:nth-of-type(2)",
+        "fallback": "td.name a",
+        "attr": "text"
+      },
+      "page_url": {
+        "selector": "td.name a:nth-of-type(2)",
+        "fallback": "td.name a",
+        "attr": "href"
+      },
+      "id": {
+        "selector": "td.name a:nth-of-type(2)",
+        "fallback": "td.name a",
+        "attr": "href",
+        "regex": "/torrent/(\\d+)/"
+      },
+      "category": {
+        "selector": "td.name span.icon a, td.name a.icon",
+        "attr": "href",
+        "regex": "/sub/(\\d+)/"
+      },
+      "seeders": {
+        "selector": "td.seeds",
+        "attr": "text",
+        "type": "int"
+      },
+      "leeches": {
+        "selector": "td.leeches",
+        "attr": "text",
+        "type": "int"
+      },
+      "size": {
+        "selector": "td.size",
+        "attr": "text",
+        "regex": "(\\d+(?:\\.\\d+)?\\s*(?:GB|MB|KB|TB|B))"
+      },
+      "verified": {
+        "selector": "td.vip, i.flaticon-vip",
+        "exists": true
+      }
+    },
+    "detail_fields": {
+      "magnet": {
+        "selector": "a[href^='magnet:']",
+        "attr": "href"
+      },
+      "info_hash": {
+        "selector": "div.infohash-box span",
+        "attr": "text"
+      },
+      "description": {
+        "selector": "div#description",
+        "attr": "text"
+      },
+      "files": {
+        "selector": "div#files ul li",
+        "attr": "text",
+        "list": true
+      },
+      "poster_url": {
+        "selector": "div.torrent-image img",
+        "attr": "src"
+      }
+    },
+    "magnet_resolve_top_n": 5
+  }
+}

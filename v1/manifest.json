@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T05:19:17.992445+00:00",
+  "revision": "20261205-0519",
+  "files": {
+    "categories": {
+      "path": "v1/categories.json",
+      "sha256": "937f3697fcb3ce552c446429f08bcd1b4408d812570e865bf3803413462e7914"
+    },
+    "languages": {
+      "path": "v1/languages.json",
+      "sha256": "7642690567a3e4254d2c529f1f23d82ce89b8d6fd2b0235f40a3c084066bd355"
+    },
+    "feeds": {
+      "path": "v1/feeds.json",
+      "sha256": "876ed0b1b9daaa9d5f9827255ef47a7bc4e3fd185dc6f5d185fefe245fa738a2"
+    },
+    "trackers": {
+      "path": "v1/trackers.json",
+      "sha256": "fb041dce585269bad1e97b1d656572d29cabb2d4c388e4016146f08476203d7d"
+    },
+    "metadata_rules": {
+      "path": "v1/metadata_rules.json",
+      "sha256": "62679702f098a7b3f46fb6914cf84a47b16230721d28ba2ef9d6513bba7aff75"
+    },
+    "providers": {
+      "piratebay": {
+        "path": "v1/providers/piratebay.json",
+        "sha256": "e2744b6f881b93a4405e81907a8cf86a4b8bb04c94c7acead0a33702b3e81a4b",
+        "enabled": true
+      },
+      "yts": {
+        "path": "v1/providers/yts.json",
+        "sha256": "4d7a856f44859a63d15f1359297a60fc06a3ef12caac283b6d161bf687bc4062",
+        "enabled": true
+      },
+      "eztv": {
+        "path": "v1/providers/eztv.json",
+        "sha256": "77c65c3d6caa2803b995b6a7c1c64b7a90c0b1ae971a6900cdd042875045be78",
+        "enabled": true
+      },
+      "nyaa": {
+        "path": "v1/providers/nyaa.json",
+        "sha256": "6c780b6ef1d1e54a4f14ddaef7630df0306980dd953f12b55ccca9749e52526f",
+        "enabled": true
+      },
+      "1337x": {
+        "path": "v1/providers/1337x.json",
+        "sha256": "517097cc3ee35a5ac4a36fa7eb399c22667bf34716df2318b023d0a8c5242cf1",
+        "enabled": true
+      },
+      "limetorrents": {
+        "path": "v1/providers/limetorrents.json",
+        "sha256": "c6b74f66650cc4d58309840dee6890a611216192fb36d5d08e079af70106b785",
+        "enabled": true
+      }
+    }
+  },
+  "extensions": {
+    "adult": {
+      "path": "v1/extensions/adult.json",
+      "sha256": "3666ecdd937a04e583fa62578870c09a9c6ea45f1337f6d4117e9026f2807c4a"
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "feeds": [
+    {
+      "id": "trending_day",
+      "type": "trending",
+      "time_window": "day",
+      "label": "Hot Today"
+    },
+    {
+      "id": "trending_week",
+      "type": "trending",
+      "time_window": "week",
+      "label": "Hot This Week"
+    },
+    {
+      "id": "popular_day",
+      "type": "popular",
+      "time_window": "day",
+      "label": "Popular Today"
+    },
+    {
+      "id": "popular_week",
+      "type": "popular",
+      "time_window": "week",
+      "label": "Popular This Week"
+    },
+    {
+      "id": "top100",
+      "type": "top100",
+      "label": "Top 100 All-Time"
+    }
+  ],
+  "curated_shelves": [
+    {
+      "id": "hot_movies",
+      "label": "Trending Movies",
+      "feed": "trending_day",
+      "category": "movies",
+      "is_adult": false
+    },
+    {
+      "id": "hot_tv",
+      "label": "Trending TV Shows",
+      "feed": "trending_day",
+      "category": "tv",
+      "is_adult": false
+    },
+    {
+      "id": "asian_drama",
+      "label": "Asian Live Action & Drama",
+      "feed": "trending_day",
+      "category": "live-action",
+      "is_adult": false
+    },
+    {
+      "id": "bollywood_hits",
+      "label": "Bollywood & Hindi Cinema",
+      "feed": "trending_week",
+      "category": "movies",
+      "subcategory": "bollywood",
+      "provider": "1337x",
+      "is_adult": false,
+      "language_filter": "hindi"
+    },
+    {
+      "id": "uhd_4k",
+      "label": "4K Ultra HD Movies",
+      "feed": "popular_week",
+      "category": "movies",
+      "subcategory": "4k",
+      "is_adult": false,
+      "quality_filter": "2160p"
+    },
+    {
+      "id": "top_anime",
+      "label": "Top English Anime",
+      "feed": "top100",
+      "category": "anime",
+      "subcategory": "english-translated",
+      "provider": "nyaa",
+      "is_adult": false
+    },
+    {
+      "id": "docs",
+      "label": "Nature & Science Documentaries",
+      "feed": "top100",
+      "category": "documentaries",
+      "is_adult": false
+    }
+  ]
+}

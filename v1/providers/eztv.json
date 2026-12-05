@@ -1,0 +1,68 @@
+{
+  "id": "eztv",
+  "display_name": "EZTV",
+  "engine": "json",
+  "enabled": true,
+  "mirrors": [
+    "https://eztv1.xyz",
+    "https://eztvx.to",
+    "https://eztv.re",
+    "https://eztv.tf"
+  ],
+  "supported_categories": [
+    "tv",
+    "video"
+  ],
+  "category_map": {},
+  "subcategories": {
+    "formats": {
+      "480p": "480p",
+      "720p": "720p",
+      "1080p": "1080p",
+      "2160p": "2160p",
+      "x264": "x264",
+      "x265": "x265",
+      "hdtv": "hdtv",
+      "web-dl": "web-dl"
+    }
+  },
+  "format_aliases": {
+    "4k": "2160p",
+    "hevc": "x265",
+    "fhd": "1080p",
+    "hd": "720p",
+    "sd": "480p"
+  },
+  "client_filter": {
+    "field": "title",
+    "type": "regex",
+    "enabled_when": "query_without_imdb"
+  },
+  "endpoints": {
+    "search": "/api/get-torrents?imdb_id={imdb_id}&page={page}&limit={limit}",
+    "browse": "/api/get-torrents?page={page}&limit={limit}",
+    "trending": "/api/get-torrents?page={page}&limit={limit}",
+    "popular": "/api/get-torrents?page={page}&limit={limit}",
+    "top100": "/api/get-torrents?page={page}&limit={limit}",
+    "details": "/api/get-torrents?imdb_id={imdb_id}"
+  },
+  "extraction": {
+    "root_path": "torrents",
+    "fields": {
+      "id": "id",
+      "title": "title",
+      "info_hash": "hash",
+      "seeders": "seeds",
+      "leeches": "peers",
+      "size_bytes": "size_bytes",
+      "magnet": "magnet_url",
+      "torrent_url": "torrent_url",
+      "upload_timestamp": "date_released_unix",
+      "imdb_id": "imdb_id",
+      "season": "season",
+      "episode": "episode",
+      "small_screenshot": "small_screenshot",
+      "large_screenshot": "large_screenshot"
+    }
+  }
+}
