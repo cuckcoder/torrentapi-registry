@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T05:19:17.992445+00:00",
-  "revision": "20261205-0519",
+  "generated_at": "2026-12-05T20:28:23.317199+00:00",
+  "revision": "20261205-2028",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -31,12 +31,12 @@
       },
       "yts": {
         "path": "v1/providers/yts.json",
-        "sha256": "4d7a856f44859a63d15f1359297a60fc06a3ef12caac283b6d161bf687bc4062",
+        "sha256": "a053694a30ab144bcf76638fda20a57ab1248e5a962e8822861c551934598dc9",
         "enabled": true
       },
       "eztv": {
         "path": "v1/providers/eztv.json",
-        "sha256": "77c65c3d6caa2803b995b6a7c1c64b7a90c0b1ae971a6900cdd042875045be78",
+        "sha256": "72aec06b92befba2bfd227f6392281d705b352e60cf022cf8d7b902e3f49e85e",
         "enabled": true
       },
       "nyaa": {
