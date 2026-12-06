@@ -4,10 +4,10 @@
   "engine": "json",
   "enabled": true,
   "mirrors": [
-    "https://eztvx.to",
-    "https://eztv.re",
     "https://eztv1.xyz",
-    "https://eztv.tf"
+    "https://eztv.tf",
+    "https://eztv.re",
+    "https://eztvx.to"
   ],
   "supported_categories": [
     "tv",
