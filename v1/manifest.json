@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:04:09.007867+00:00",
-  "revision": "20261207-0804",
+  "generated_at": "2026-12-08T01:58:06.930605+00:00",
+  "revision": "20261208-0158",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -17,7 +17,7 @@
     },
     "trackers": {
       "path": "v1/trackers.json",
-      "sha256": "d9ca764e5a79c000e10cc9342c5e8f90fbb880fa9966d64756d27da5bab467c2"
+      "sha256": "f575c2054818f7d553b94b470675657c5ef9df1e9e8fb8a27f77ebfc939e7d30"
     },
     "metadata_rules": {
       "path": "v1/metadata_rules.json",
