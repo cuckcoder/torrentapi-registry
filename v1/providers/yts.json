@@ -4,9 +4,9 @@
   "engine": "json",
   "enabled": true,
   "mirrors": [
-    "https://movies-api.accel.li",
     "https://yts.bz",
     "https://yts.lt",
+    "https://movies-api.accel.li",
     "https://yts.gg",
     "https://yts.mx"
   ],

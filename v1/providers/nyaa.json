@@ -4,8 +4,8 @@
   "engine": "rss",
   "enabled": true,
   "mirrors": [
-    "https://nyaa.si",
     "https://nyaa.net",
+    "https://nyaa.si",
     "https://nyaa.land",
     "https://nyaa.iss.ink"
   ],
