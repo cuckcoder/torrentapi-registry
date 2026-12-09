@@ -5,9 +5,9 @@
   "enabled": true,
   "mirrors": [
     "https://yts.bz",
-    "https://yts.lt",
-    "https://movies-api.accel.li",
     "https://yts.gg",
+    "https://movies-api.accel.li",
+    "https://yts.lt",
     "https://yts.mx"
   ],
   "supported_categories": [
