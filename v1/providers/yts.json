@@ -4,10 +4,10 @@
   "engine": "json",
   "enabled": true,
   "mirrors": [
-    "https://yts.bz",
     "https://movies-api.accel.li",
     "https://yts.lt",
     "https://yts.gg",
+    "https://yts.bz",
     "https://yts.mx"
   ],
   "supported_categories": [
