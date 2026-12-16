@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:56:06.814209+00:00",
-  "revision": "20261216-0556",
+  "generated_at": "2026-12-16T21:01:57.537183+00:00",
+  "revision": "20261216-2101",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -31,7 +31,7 @@
       },
       "yts": {
         "path": "v1/providers/yts.json",
-        "sha256": "e138e51e135ff4233016df3e05f8bff2dedd4c088be832ea5ebc16061c9a6f92",
+        "sha256": "4d7a856f44859a63d15f1359297a60fc06a3ef12caac283b6d161bf687bc4062",
         "enabled": true
       },
       "eztv": {
@@ -41,7 +41,7 @@
       },
       "nyaa": {
         "path": "v1/providers/nyaa.json",
-        "sha256": "975c38ee6df1dc84747d1f7da6fcf2c1a494cd3b829d3d078e6eb82f7c3fb225",
+        "sha256": "6c780b6ef1d1e54a4f14ddaef7630df0306980dd953f12b55ccca9749e52526f",
         "enabled": true
       },
       "1337x": {
@@ -51,7 +51,7 @@
       },
       "limetorrents": {
         "path": "v1/providers/limetorrents.json",
-        "sha256": "c6b74f66650cc4d58309840dee6890a611216192fb36d5d08e079af70106b785",
+        "sha256": "c12d1f694c5b1db7e7afc7b751f1d9a21f525df1b575a4abf0e1e84c5915bed6",
         "enabled": true
       }
     }
