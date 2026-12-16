@@ -6,8 +6,8 @@
   "mirrors": [
     "https://movies-api.accel.li",
     "https://yts.lt",
-    "https://yts.gg",
     "https://yts.bz",
+    "https://yts.gg",
     "https://yts.mx"
   ],
   "supported_categories": [
