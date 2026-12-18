@@ -5,8 +5,8 @@
   "enabled": true,
   "mirrors": [
     "https://www.limetorrents.fun",
-    "https://limetorrents.lol",
-    "https://limetorrents.cc"
+    "https://limetorrents.cc",
+    "https://limetorrents.lol"
   ],
   "supported_categories": [
     "movies",
