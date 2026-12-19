@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T04:18:44.700571+00:00",
-  "revision": "20261219-0418",
+  "generated_at": "2026-12-19T05:08:27.870853+00:00",
+  "revision": "20261219-0508",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -31,7 +31,7 @@
       },
       "yts": {
         "path": "v1/providers/yts.json",
-        "sha256": "4d7a856f44859a63d15f1359297a60fc06a3ef12caac283b6d161bf687bc4062",
+        "sha256": "f482072ce8f62432d7d76b5d5224a075215dbe77affa052cc02540d822aa2c84",
         "enabled": true
       },
       "eztv": {
