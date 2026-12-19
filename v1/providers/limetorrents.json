@@ -96,6 +96,15 @@
       "description": {
         "selector": "div#content",
         "attr": "text"
+      },
+      "files": {
+        "selector": "div.torrent-details ul li, div.torrentinfo ul li",
+        "attr": "text",
+        "list": true
+      },
+      "poster_url": {
+        "selector": "div.torrent-details img, div.torrentinfo img",
+        "attr": "src"
       }
     },
     "magnet_resolve_top_n": 5

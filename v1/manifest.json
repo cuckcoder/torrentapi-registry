@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T17:42:40.423627+00:00",
-  "revision": "20261218-1742",
+  "generated_at": "2026-12-19T04:17:25.108359+00:00",
+  "revision": "20261219-01",
   "files": {
     "categories": {
       "path": "v1/categories.json",
-      "sha256": "937f3697fcb3ce552c446429f08bcd1b4408d812570e865bf3803413462e7914"
+      "sha256": "40f7f9a3e55bec8c3393f146d49bf0b6da5ba87429dc85a44ae676b077978c29"
     },
     "languages": {
       "path": "v1/languages.json",
@@ -24,9 +24,9 @@
       "sha256": "62679702f098a7b3f46fb6914cf84a47b16230721d28ba2ef9d6513bba7aff75"
     },
     "providers": {
-      "piratebay": {
-        "path": "v1/providers/piratebay.json",
-        "sha256": "e2744b6f881b93a4405e81907a8cf86a4b8bb04c94c7acead0a33702b3e81a4b",
+      "1337x": {
+        "path": "v1/providers/1337x.json",
+        "sha256": "c9f27798f3ce7f3d898b7f7a7e54194d6c5d41c0a9db3954b40b18e7ad234cae",
         "enabled": true
       },
       "yts": {
@@ -41,17 +41,17 @@
       },
       "nyaa": {
         "path": "v1/providers/nyaa.json",
-        "sha256": "975c38ee6df1dc84747d1f7da6fcf2c1a494cd3b829d3d078e6eb82f7c3fb225",
+        "sha256": "0dc0539459ae4260ae3287cdfdc388d411702acadb2aa540a44f7b8a7d2ace3f",
         "enabled": true
       },
-      "1337x": {
-        "path": "v1/providers/1337x.json",
-        "sha256": "517097cc3ee35a5ac4a36fa7eb399c22667bf34716df2318b023d0a8c5242cf1",
+      "piratebay": {
+        "path": "v1/providers/piratebay.json",
+        "sha256": "e2744b6f881b93a4405e81907a8cf86a4b8bb04c94c7acead0a33702b3e81a4b",
         "enabled": true
       },
       "limetorrents": {
         "path": "v1/providers/limetorrents.json",
-        "sha256": "c6b74f66650cc4d58309840dee6890a611216192fb36d5d08e079af70106b785",
+        "sha256": "057078be98089546497a28a1040c9327e4aa9ef5bd271e24556aca3a31197d20",
         "enabled": true
       }
     }

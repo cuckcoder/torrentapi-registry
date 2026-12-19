@@ -56,16 +56,26 @@
       "seeders": "nyaa:seeders",
       "leeches": "nyaa:leechers",
       "size": "nyaa:size",
+      "category_id": "nyaa:categoryId",
       "verified": "nyaa:trusted"
     },
     "detail_fields": {
       "description": {
-        "selector": "div#torrent-description",
+        "selector": "div#torrent-description, div.panel-body.markdown",
         "attr": "text"
       },
       "info_hash": {
         "selector": "kbd",
         "attr": "text"
+      },
+      "files": {
+        "selector": "div.torrent-file-list li",
+        "attr": "text",
+        "list": true
+      },
+      "poster_url": {
+        "selector": "div.panel-body.markdown img, div#torrent-description img",
+        "attr": "src"
       }
     }
   }

@@ -7,8 +7,7 @@
     "https://1337x.torrentbay.to",
     "https://1337x.to",
     "https://1337x.so",
-    "https://1337x.st",
-    "https://1337x.ws"
+    "https://1337x.st"
   ],
   "supported_categories": [
     "movies",
@@ -187,6 +186,12 @@
       "poster_url": {
         "selector": "div.torrent-image img",
         "attr": "src"
+      },
+      "imdb_id": {
+        "selector": "a[href*='imdb.com/title/tt']",
+        "attr": "href",
+        "regex": "imdb\\.com/title/(tt\\d+)",
+        "case_insensitive": true
       }
     },
     "magnet_resolve_top_n": 5

@@ -11,9 +11,9 @@
         "films"
       ],
       "providers": [
+        "1337x",
         "yts",
         "piratebay",
-        "1337x",
         "limetorrents"
       ]
     },
@@ -29,9 +29,9 @@
         "show"
       ],
       "providers": [
+        "1337x",
         "eztv",
         "piratebay",
-        "1337x",
         "limetorrents"
       ]
     },
@@ -44,10 +44,10 @@
         "animation"
       ],
       "providers": [
-        "nyaa",
         "1337x",
-        "limetorrents",
-        "piratebay"
+        "nyaa",
+        "piratebay",
+        "limetorrents"
       ]
     },
     {
@@ -61,8 +61,8 @@
         "documentary"
       ],
       "providers": [
-        "yts",
         "1337x",
+        "yts",
         "piratebay"
       ]
     },
@@ -88,12 +88,12 @@
         "media"
       ],
       "providers": [
-        "piratebay",
-        "yts",
         "1337x",
-        "limetorrents",
+        "yts",
+        "eztv",
         "nyaa",
-        "eztv"
+        "piratebay",
+        "limetorrents"
       ]
     }
   ]
