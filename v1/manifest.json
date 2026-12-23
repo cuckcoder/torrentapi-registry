@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:17:59.975314+00:00",
-  "revision": "20261222-1917",
+  "generated_at": "2026-12-23T05:58:22.046458+00:00",
+  "revision": "20261223-0558",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -17,7 +17,7 @@
     },
     "trackers": {
       "path": "v1/trackers.json",
-      "sha256": "85004c30ccc40c4895b516b2f1f24bf9a7dfc976db18ac2a60979af2f8db92f2"
+      "sha256": "9e3f4fcea36c92d205f1180e0dd3ea9e2154f934e31ee8e9481763f11bd24823"
     },
     "metadata_rules": {
       "path": "v1/metadata_rules.json",
@@ -31,12 +31,12 @@
       },
       "yts": {
         "path": "v1/providers/yts.json",
-        "sha256": "a053694a30ab144bcf76638fda20a57ab1248e5a962e8822861c551934598dc9",
+        "sha256": "ab7e044def8a4d56db305df9c187e57fd0e306174428c23b823362ecdc2412c6",
         "enabled": true
       },
       "eztv": {
         "path": "v1/providers/eztv.json",
-        "sha256": "72aec06b92befba2bfd227f6392281d705b352e60cf022cf8d7b902e3f49e85e",
+        "sha256": "4df1487090795ebf296ff08d28d358ed4c7f2f6e8a065d851fdad6517c2b53bd",
         "enabled": true
       },
       "nyaa": {
