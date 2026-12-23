@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T05:58:22.046458+00:00",
-  "revision": "20261223-0558",
+  "generated_at": "2026-12-23T18:58:53.574045+00:00",
+  "revision": "20261223-1858",
   "files": {
     "categories": {
       "path": "v1/categories.json",
@@ -36,7 +36,7 @@
       },
       "eztv": {
         "path": "v1/providers/eztv.json",
-        "sha256": "4df1487090795ebf296ff08d28d358ed4c7f2f6e8a065d851fdad6517c2b53bd",
+        "sha256": "1738f2bf4a44c9bab4f55c7c42c376e51c068b0a087b1d2bdc4c3dd2314438ea",
         "enabled": true
       },
       "nyaa": {
