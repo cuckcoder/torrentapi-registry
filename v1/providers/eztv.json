@@ -5,8 +5,8 @@
   "enabled": true,
   "mirrors": [
     "https://eztvx.to",
-    "https://eztv.tf",
     "https://eztv.re",
+    "https://eztv.tf",
     "https://eztv1.xyz"
   ],
   "supported_categories": [

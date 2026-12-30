@@ -4,8 +4,8 @@
   "engine": "html",
   "enabled": true,
   "mirrors": [
-    "https://www.limetorrents.fun",
     "https://limetorrents.cc",
+    "https://www.limetorrents.fun",
     "https://limetorrents.lol"
   ],
   "supported_categories": [
