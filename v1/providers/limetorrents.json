@@ -4,9 +4,9 @@
   "engine": "html",
   "enabled": true,
   "mirrors": [
-    "https://limetorrents.cc",
     "https://www.limetorrents.fun",
-    "https://limetorrents.lol"
+    "https://limetorrents.lol",
+    "https://limetorrents.cc"
   ],
   "supported_categories": [
     "movies",
